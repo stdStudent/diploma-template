@@ -1,0 +1,90 @@
+%! Author = stdStudent
+%! Year = 2025
+
+% title page
+\thispagestyle{empty}
+\IfFileExists{confidential/private.tex}
+    {\input{confidential/private}}
+    {\input{confidential/public}}
+
+{\small\setstretch{1.0}
+    \begin{center}
+        МИНОБРНАУКИ РОССИИ \\
+        Федеральное государственное бюджетное \\
+        образовательное учреждение высшего образования \\
+        \textbf{<<\myUni>> \\
+        (ФГБОУ ВО <<\myUniShort>>)}
+
+        \vspace{10mm}
+
+        \myFaculty \\
+        \myDepartament
+    \end{center}
+
+    \vspace{15mm}
+
+    \begin{center}
+        \textbf{\MakeUppercase{ВЫПУСКНАЯ КВАЛИФИКАЦИОННАЯ РАБОТА}}
+
+        \textbf{\MakeUppercase{ДИПЛОМНАЯ РАБОТА}}
+    \end{center}
+
+    \vfill
+
+    \begin{center}
+    {\large\textbf{\myTitle}} % тема работы
+    \end{center}
+
+    \vfill
+
+    \noindent
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcl}
+        \MakeUppercase{Допустить к защите}  & \hfill    & Выполнил студент                          \\
+        и.о. заведующего кафедрой,          &           & \myName                                   \\ % имя студента
+        доктор технических наук,            &           & академической группы \myGroup             \\ % группа студента
+        \myDirector                         &           & очной формы обучения                      \\
+                                            &           & направления подготовки (специальности)    \\
+                                            &           & \mySpecialityNumber \ \mySpecialityName   \\
+                                            &           &                                           \\
+
+        $\underset{\text{(подпись)}}{\underline{\hspace{7.7cm}}}$
+        &
+        & $\underset{\text{(подпись)}}{\underline{\hspace{7.7cm}}}$                                 \\
+    \end{tabular*}
+
+    \vspace{10mm}
+
+    \noindent
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcl}
+                        & \hfill    &                                               \\
+        Нормоконтроль   &           & Научный руководитель                          \\
+        \myVerifier     &           & \myDirector                                   \\
+                        &           & доцент кафедры компьютерной безопасности,     \\
+                        &           & доктор технических наук                       \\
+                        &           &                                               \\
+
+        $\underset{\text{(подпись)}}{\underline{\hspace{7.7cm}}}$
+        &
+        & $\underset{\text{(подпись)}}{\underline{\hspace{7.7cm}}}$                 \\
+    \end{tabular*}
+
+    \vspace{10mm}
+
+    \noindent
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcl}
+        & \hfill    &                                                               \\
+        &           & Научный консультант                                           \\
+        &           & \myConsultant                                                 \\
+        &           &                                                               \\
+        &           & $\underset{\text{(подпись)}}{\underline{\hspace{7.7cm}}}$     \\
+    \end{tabular*}
+
+    \vspace{10mm}
+
+    \begin{center}
+        \myCity \\
+        \the\year{}
+    \end{center}
+}
+
+%end title page --------------------------------------

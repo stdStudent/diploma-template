@@ -1,0 +1,33 @@
+%! Author = stdStudent
+%! Year = 2025
+
+\usepackage[
+    type={CC},              % Creative Commons
+    modifier={by-sa},       % BY - сохранение авторства, SA - сохранение условий лицензии, NC - некоммерческое использование
+    version={4.0},          % версия лицензии
+    lang={Russian}          % язык (ссылка ведёт на русскоязычную версию)
+]{doclicense}
+\usepackage{fontawesome}
+
+\newcommand{\codeLicenseSPDX}{MPL-2.0}   % SPDX идентификатор лицензии для кода
+\newcommand{\githubUsername}{stdStudent} % никнейм на GitHub
+
+\newcommand{\showLicense}{
+    \vfill
+    \begin{flushright}
+        \href{\doclicenseURL}{\doclicenseIcon}\hspace{0.2em}%
+        \begin{tikzpicture}[
+            icon/.style={
+                draw=black!100,
+                rounded corners=2pt,
+                inner sep=3pt,
+                line width=1.3pt,
+            },
+            baseline=(current bounding box.base)
+        ]
+            \node[icon, anchor=base, yshift=2.3pt] {\ttfamily\tiny\bfseries \codeLicenseSPDX};
+        \end{tikzpicture}\hspace{0.2em}%
+        \href{https://github.com/\githubUsername}{\raisebox{-.2ex}{\faGithub}}
+    \end{flushright}
+}
+

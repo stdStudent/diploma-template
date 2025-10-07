@@ -1,0 +1,12 @@
+# Jetbrains
+.idea
+
+# LaTeX
+auxil
+out
+
+# Temporary/result files
+*.pdf
+
+# Specific
+src/confidential/private.tex
